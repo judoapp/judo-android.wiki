@@ -23,7 +23,7 @@ repositories {
 }
 
 dependencies {
-    implementation("app.judo:sdk:1.0.0")
+    implementation("app.judo:judo-sdk:1.0.0")
 }
 ```
 
@@ -38,7 +38,7 @@ repositories {
 }
 
 dependencies {
-    implementation "app.judo:sdk:1.0.0"
+    implementation "app.judo:judo-sdk:1.0.0"
 }
 ```
 
