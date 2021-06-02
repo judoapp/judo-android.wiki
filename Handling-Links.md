@@ -1,4 +1,4 @@
-# Deep and Universal Links
+# Handling Links
 
 Experiences are hosted at and ultimately identifiable by a web link (a URL), sometimes referred to as universal links or app links, with associated domains. Such links are fully qualified web URLs with `https` schemes.
 
@@ -64,3 +64,7 @@ Then add `android:autoVerify="true"` to any one of your Intent filters. Note tha
 [Android Developer Documentation - Handling Android App Links](https://developer.android.com/training/app-links)
 
 [Android Developer Documentation - Verify Android App Links](https://developer.android.com/training/app-links/verify-site-associations)
+
+---
+
+Continue to [Setting up Remote Notification Sync](Remote-Notification-Sync).

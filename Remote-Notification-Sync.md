@@ -41,4 +41,4 @@ override fun onMessageReceived(p0: RemoteMessage) {
 
 ---
 
-Continue to [Background Fetch Sync](Background-Fetch-Sync).
+Continue to [Background Sync via WorkManager](Background-Sync).

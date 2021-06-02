@@ -72,10 +72,6 @@ WorkManager.getInstance(this).enqueueUniquePeriodicWork("judo-sync", ExistingPer
 
  ```
 
-```swift
-Judo.sharedInstance.registerAppRefreshTask(taskIdentifier: "app.judo.background.refresh")
-```
-
 ---
 
 You've completed the initial integration!  However, other optional steps remain for for more advanced features, namely [User Info customization](User-Info), handling both [Custom Actions and Analytics Integrations](Custom-Actions-and-Analytics).
