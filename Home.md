@@ -18,7 +18,7 @@ To add the dependency to your project's `build.gradle`. First, add this GitHub r
 repositories {
     // ...
     maven {
-        url 'http://judoapp.github.io/judo-android/sdk/maven'
+        url 'https://judoapp.github.io/judo-android/sdk/maven'
     }
 }
 
@@ -33,7 +33,7 @@ dependencies {
 repositories {
     // ...
     maven {
-        url = uri("http://judoapp.github.io/judo-android/sdk/maven")
+        url = uri("https://judoapp.github.io/judo-android/sdk/maven")
     }
 }
 
