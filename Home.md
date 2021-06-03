@@ -15,6 +15,7 @@ To add the dependency to your project's `build.gradle`. First, add this GitHub r
 
 **Groovy**:
 ```groovy
+// (Note that repositories may need to be set in settings.gradle)
 repositories {
     // ...
     maven {
@@ -22,6 +23,7 @@ repositories {
     }
 }
 
+// Add the following in app-level build.gradle:
 dependencies {
     implementation 'app.judo:judo-sdk:1.0.0'
 }
@@ -30,6 +32,7 @@ dependencies {
 **Kotlin KTS**:
 
 ```kotlin
+// (Note that repositories may need to be set in settings.gradle)
 repositories {
     // ...
     maven {
@@ -37,6 +40,7 @@ repositories {
     }
 }
 
+// Add the following in app-level build.gradle:
 dependencies {
     implementation("app.judo:judo-sdk:1.0.0")
 }
