@@ -55,7 +55,7 @@ In your Application class's `onCreate` template method, add the following lines 
 Judo.initialize(
     application = this,
     accessToken = "<ACCESS TOKEN HERE>",
-    domains = "<APP-DOMAIN-HERE>",
+    domains = arrayOf("<APP-DOMAIN-HERE>"),
 )
 
 // Request that Judo perform a sync on start. This is asynchronous, and in the event of no pending updates will consist of only a small, single HTTP request.
