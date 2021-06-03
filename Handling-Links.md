@@ -10,7 +10,7 @@ As such, we support opening Judo Experience links with both `http` and `https` l
 
 You will have received a Judo universal link domain from us when setting up your account (such as `myapp.judo.app`, which will be used below as an example).
 
-For the using deep (custom scheme) links, you should decide on a URI scheme for them. The purpose of these "shim" deep links is to allow other parts of your app (such as a CMS) to link directly to Experiences without ending up presenting a Safari instance.
+For deep (custom scheme) links, you should decide on a URI scheme for them. The purpose of these "shim" deep links is to allow other parts of your app (such as a CMS) to link directly to Experiences without potentially displaying the user a prompt to open a browser.
 
 For the standard setup of Judo, use an Intent Filter in your app's manifest to direct links to the Judo SDK's Experience Activity.
 
