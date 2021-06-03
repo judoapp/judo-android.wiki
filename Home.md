@@ -9,6 +9,8 @@ You need your app's Judo Access Token (found at the [Judo web interface](https:/
 
 You will also need at least once Domain configured in the Judo settings as well. These domains are subdomains within the `.judo.app` top-level domain.
 
+(Note that the SDK requires the `android.permission.INTERNET` permission, naturally enough.)
+
 ## Install the SDK
 
 To add the dependency to your project's `build.gradle`. First, add this GitHub repository as a Maven-format repository:
