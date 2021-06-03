@@ -62,6 +62,7 @@ Judo.initialize(
     application = this,
     accessToken = "<ACCESS TOKEN HERE>",
     "<APP-DOMAIN-HERE>"
+    // if your app has additional domains, you can append them here as additional varargs.
 )
 
 // Request that Judo perform a sync on start. This is asynchronous, and in the event of no pending updates will consist of only a small, single HTTP request.
