@@ -32,7 +32,7 @@ dependencies {
 **Kotlin KTS**:
 
 ```kotlin
-// (Note that repositories may need to be set in settings.gradle)
+// (Note that repositories may need to be set in settings.gradle.kts)
 repositories {
     // ...
     maven {
@@ -40,7 +40,7 @@ repositories {
     }
 }
 
-// Add the following in app-level build.gradle:
+// Add the following in app-level build.gradle.kts:
 dependencies {
     implementation("app.judo:judo-sdk:1.0.0")
 }
