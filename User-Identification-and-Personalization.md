@@ -1,0 +1,37 @@
+# User Identification and Personalization
+
+You can identify your current user to Judo to enable personalization (of text copy and dynamic URLs on Actions, Images, WebViews, etc.) and also associate and attribute them in Judo's analytics.
+
+
+## Usage
+
+On the `Judo` singleton, there is an `identify()` method you can call with an optional `userId` and a `traits`.  `traits` is a Map<String, Any>, and is expected to be JSON-compatible data.
+
+The `traits` dictionary is exposed as the `user.` data in the Experiences themselves.
+
+```kotlin
+Judo.identify(
+    userId = "john@example.com",
+    traits = hashMapOf(
+        "premiumTier" to true,
+        "name" to "John Doe",
+        "tags" to listOf("foo", "bar", "baz"),
+        "pointsBalance" to "50000"
+    )
+)
+```
+
+This information is persisted across app restarts, but naturally we recommend calling it every time your user data changes (such as logging in, logging out, etc.)
+
+
+## Usage within an Experience
+
+The designer can then consume these values in several different ways using Judo's interpolation syntax, prefixed with `user.`. In a text field, they can use something like the following in a Text layer:
+
+    Good morning, {{ user.name }}.
+
+And a URL in an Image layer might be something like:
+
+    http://myapi.example.com/v1/users/{{ user.id }}/avatar.jpg
+
+NB. The `userID` you provided to Identify is mixed into the userInfo data as `userID` and is also available. If you set a value named `userID` in traits directly (not recommended), it will be shadowed.
