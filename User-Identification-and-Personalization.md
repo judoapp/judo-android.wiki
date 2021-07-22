@@ -5,7 +5,7 @@ You can identify your current user to Judo to enable personalization (of text co
 
 ## Usage
 
-On the `Judo` singleton, there is an `identify()` method you can call with an optional `userId` and a `traits`.  `traits` is a Map<String, Any>, and is expected to be JSON-compatible data.
+On the `Judo` singleton, there is an `identify()` method you can call with an optional `userId` and a `traits`.  `traits` is a `Map<String, Any>`, and is expected to be JSON-compatible data.
 
 The `traits` dictionary is exposed as the `user.` data in the Experiences themselves.
 
