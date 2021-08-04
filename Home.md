@@ -65,7 +65,7 @@ Judo.initialize(
 )
 
 // Request that Judo perform a sync on start. This is asynchronous, and in the event of no pending updates will consist of only a small, single HTTP request.
-Judo.performSync(prefetchAssets = false) {
+Judo.performSync() {
     Log.d(TAG, "Judo experience sync completed")
 }
 ```
