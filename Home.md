@@ -13,7 +13,7 @@ You will also need a Domain configured in the Judo settings as well. These domai
 
 ## Install the SDK
 
-To add the dependency to your project's `build.gradle`. First, add this GitHub repository as a Maven-format repository:
+To add the dependency to your project's `build.gradle`. First, add these GitHub repositories as a Maven-format repository:
 
 **Groovy**:
 ```groovy
@@ -23,11 +23,14 @@ repositories {
     maven {
         url 'https://judoapp.github.io/judo-android/sdk/maven'
     }
+    maven {
+        url 'https://judoapp.github.io/judo-android-libs/maven'
+    }
 }
 
 // Add the following in app-level build.gradle:
 dependencies {
-    implementation 'app.judo:judo-sdk:1.0.0'
+    implementation 'app.judo:judo-sdk:1.3.0'
 }
 ```
 
@@ -40,11 +43,14 @@ repositories {
     maven {
         url = uri("https://judoapp.github.io/judo-android/sdk/maven")
     }
+    maven {
+        url = uri("https://judoapp.github.io/judo-android-libs/maven")
+    }
 }
 
 // Add the following in app-level build.gradle.kts:
 dependencies {
-    implementation("app.judo:judo-sdk:1.0.0")
+    implementation("app.judo:judo-sdk:1.3.0")
 }
 ```
 
