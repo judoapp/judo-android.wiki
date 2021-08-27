@@ -30,7 +30,7 @@ repositories {
 
 // Add the following in app-level build.gradle:
 dependencies {
-    implementation 'app.judo:judo-sdk:1.3.0'
+    implementation 'app.judo:judo-sdk:1.3.1'
 }
 ```
 
@@ -50,7 +50,7 @@ repositories {
 
 // Add the following in app-level build.gradle.kts:
 dependencies {
-    implementation("app.judo:judo-sdk:1.3.0")
+    implementation("app.judo:judo-sdk:1.3.1")
 }
 ```
 
