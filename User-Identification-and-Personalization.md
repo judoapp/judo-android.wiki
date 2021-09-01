@@ -2,8 +2,7 @@
 
 You can identify your current user to Judo to enable personalization (of text copy and dynamic URLs on Actions, Images, WebViews, etc.) and also associate and attribute them in Judo's analytics.
 
-
-## Usage
+## Identifying a User and setting Traits
 
 On the `Judo` singleton, there is an `identify()` method you can call with an optional `userId` and a `traits`.  `traits` is a `Map<String, Any>`, and is expected to be JSON-compatible data.
 
@@ -35,3 +34,7 @@ And a URL in an Image layer might be something like:
     http://myapi.example.com/v1/users/{{ user.id }}/avatar.jpg
 
 NB. The `userID` you provided to Identify is mixed into the userInfo data as `userID` and is also available. If you set a value named `userID` in traits directly (not recommended), it will be shadowed.
+
+## Resetting User Data/Logging Out
+
+Call Judo.reset() to clear the User ID, traits, and cycle the Anonymous ID.
