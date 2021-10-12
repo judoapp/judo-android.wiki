@@ -4,15 +4,21 @@ You can identify your current user to Judo to enable personalization (of text co
 
 ## Identifying a User and setting Traits
 
-On the `Judo` singleton, there is an `identify()` method you can call with an optional `userId` and a `traits`.  `traits` is a `Map<String, Any>`, and is expected to be JSON-compatible data.
+On the `Judo` singleton, there is an `identify()` method you can call with an optional `userId` and a `traits`.
+
+`userId` is a unique identifier for your user, constant across time. Don't use a user's email address here; that could potentially change if the user updates their email address in your app, for example.
+
+`traits` is a `Map<String, Any>`, and is expected to be JSON-compatible data.
 
 The `traits` dictionary is exposed as the `user.` data in the Experiences themselves.
 
 ```kotlin
 Judo.identify(
-    userId = "john@example.com",
+    // NB: don't use an email address here!
+    userId = "1234567",
     traits = hashMapOf(
         "premiumTier" to true,
+        "email" to "john@example.com",
         "name" to "John Doe",
         "tags" to listOf("foo", "bar", "baz"),
         "pointsBalance" to "50000"
